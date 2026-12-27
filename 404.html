@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>web01labs</title>
+<script>
+  // Tappio used to live at web01labs.com/tappio/… — send those addresses to tappio.web01labs.com
+  var p = location.pathname;
+  if(p.indexOf('/tappio') === 0){ var rest = p.slice(7) || '/'; if(rest.indexOf('/c/') === 0 || rest === '/c') rest = '/app/'; location.replace('https://tappio.web01labs.com' + rest + location.search + location.hash); }
+</script>
+<style>body{font-family:system-ui,sans-serif;background:#f4f2ee;color:#111;display:grid;place-items:center;min-height:100vh;margin:0}a{color:#ff5b1f;font-weight:700}</style></head>
+<body><div style="text-align:center"><h1 style="font-size:48px;margin:0">404</h1><p>This page doesn’t exist. <a href="/">Go to web01labs.com</a></p></div></body></html>
