@@ -8,7 +8,7 @@
   if(/[#&]c=/.test(location.hash)) location.replace('https://tappio.web01labs.com/app/' + location.hash);
 </script>
 <title>web01labs — small apps that do one thing well</title>
-<meta name="description" content="web01labs makes small, free, privacy-first apps. Meet Tappio, the business card that comes alive.">
+<meta name="description" content="web01labs makes small, free, privacy-first apps. Meet Tappio, the business card that comes alive, and Spinly, the wheel that decides for you.">
 <meta name="theme-color" content="#111111">
 <meta property="og:title" content="web01labs">
 <meta property="og:description" content="Small, free, privacy-first apps.">
@@ -43,6 +43,17 @@ h1 s{text-decoration:none;color:transparent;-webkit-text-stroke:2px var(--ink)}
 .tappio .cards i{position:absolute;inset:0;border-radius:22px;background:#f6d466;transform:rotate(-12deg) translate(-40px,10px);box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
 .tappio .cards i+i{background:#fff;transform:rotate(-4deg)}
 .tappio .cards b{position:absolute;right:70px;bottom:70px;width:90px;height:90px;border-radius:50%;background:#3a6ff7;transform:rotate(-4deg)}
+.spinly{background:#1d1645;color:#fff}
+.spinly p{color:#c9c2ee}
+.spinly .wheel{position:absolute;right:-58px;top:-58px;width:180px;height:180px;border-radius:50%;pointer-events:none;
+  background:conic-gradient(#ff5d8f 0 60deg,#ffc94d 0 120deg,#6c5cff 0 180deg,#3ddc97 0 240deg,#38b6ff 0 300deg,#ff8a4c 0 360deg);
+  box-shadow:0 0 0 10px #120d2b;animation:spin 14s linear infinite}
+.spinly .wheel::after{content:"";position:absolute;inset:38%;border-radius:50%;background:#fff;box-shadow:0 0 0 6px #120d2b}
+.spinly:hover .wheel{animation-duration:1.6s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.soon.wide{grid-column:1/-1;min-height:0;flex-direction:row;align-items:center;gap:18px;padding:22px 26px}
+.soon.wide h2{margin:0;font-size:26px}
+@media(prefers-reduced-motion:reduce){.spinly .wheel{animation:none}}
 .soon{background:transparent;border:1.5px dashed var(--line);color:var(--mute)}
 .soon h2{color:var(--ink);font-size:32px}
 .about{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:60px 0}
@@ -60,7 +71,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 46px;display:flex;justify
 .demo-ph video{width:100%;height:100%;border-radius:36px;object-fit:cover;display:block;background:#000}
 @media(max-width:860px){.demo-in{grid-template-columns:1fr;justify-items:center;text-align:center}.demo p{margin:0 auto}}
 .kofi{display:inline-flex;align-items:center;gap:10px;background:#ff5b1f;color:#fff!important;font-weight:700;font-size:15px;padding:13px 20px;border-radius:999px;text-decoration:none;transition:transform .15s}.kofi:hover{transform:translateY(-2px)}.kofi svg{flex:0 0 auto}
-@media(max-width:860px){.apps{grid-template-columns:1fr}.tappio{grid-column:auto}.about{grid-template-columns:1fr}.app{min-height:300px}.tappio .cards{width:240px;height:160px;right:-70px;bottom:auto;top:-62px;opacity:.9}.tappio img.ic{display:none}.tappio{padding-top:150px}}
+@media(max-width:860px){.apps{grid-template-columns:1fr}.tappio{grid-column:auto}.soon.wide{flex-direction:column;align-items:flex-start}.about{grid-template-columns:1fr}.app{min-height:300px}.tappio .cards{width:240px;height:160px;right:-70px;bottom:auto;top:-62px;opacity:.9}.tappio img.ic{display:none}.tappio{padding-top:150px}}
 </style>
 </head>
 <body>
@@ -84,8 +95,15 @@ footer{border-top:1px solid var(--line);padding:28px 0 46px;display:flex;justify
       <p>The business card that comes alive. Share by QR, scan event badges, take meeting notes and send the report.</p>
       <span class="go">Meet Tappio →</span>
     </a>
-    <div class="app soon">
-      <span class="no">APP 02</span>
+    <a class="app spinly" href="https://spinly.web01labs.com/">
+      <div class="wheel" aria-hidden="true"></div>
+      <span class="no">APP 02 · ANDROID + WEB</span>
+      <h2>Spinly</h2>
+      <p>Can't decide? Add your options, spin the wheel and do what it lands on. Knock-out mode, saved wheels and shareable links.</p>
+      <span class="go">Spin a wheel →</span>
+    </a>
+    <div class="app soon wide">
+      <span class="no">APP 03</span>
       <h2>In the lab.</h2>
       <p>The next micro app is being built. Check back soon.</p>
     </div>
@@ -116,7 +134,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 46px;display:flex;justify
 
   <footer>
     <span>© 2026 web01labs</span>
-    <span><a href="https://tappio.web01labs.com/privacy.html">Tappio privacy policy</a> &nbsp;·&nbsp; <a href="https://ko-fi.com/ameykulkarni10" target="_blank" rel="noopener">Buy me a coffee</a></span>
+    <span><a href="https://tappio.web01labs.com/privacy.html">Tappio privacy</a> &nbsp;·&nbsp; <a href="https://spinly.web01labs.com/privacy.html">Spinly privacy</a> &nbsp;·&nbsp; <a href="https://ko-fi.com/ameykulkarni10" target="_blank" rel="noopener">Buy me a coffee</a></span>
   </footer>
 </div>
 </body>
