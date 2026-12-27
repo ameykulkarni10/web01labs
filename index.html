@@ -8,7 +8,7 @@
   if(/[#&]c=/.test(location.hash)) location.replace('https://tappio.web01labs.com/app/' + location.hash);
 </script>
 <title>web01labs — small apps that do one thing well</title>
-<meta name="description" content="web01labs makes small, free, privacy-first apps. Meet Tappio, the business card that comes alive, and Spinly, the wheel that decides for you.">
+<meta name="description" content="web01labs makes small, free, privacy-first apps. Meet Tappio, the business card that comes alive, Spinly, the wheel that decides for you, and Patta, scores for Indian card games.">
 <meta name="theme-color" content="#111111">
 <meta property="og:title" content="web01labs">
 <meta property="og:description" content="Small, free, privacy-first apps.">
@@ -54,6 +54,14 @@ h1 s{text-decoration:none;color:transparent;-webkit-text-stroke:2px var(--ink)}
 .soon.wide{grid-column:1/-1;min-height:0;flex-direction:row;align-items:center;gap:18px;padding:22px 26px}
 .soon.wide h2{margin:0;font-size:26px}
 @media(prefers-reduced-motion:reduce){.spinly .wheel{animation:none}}
+.patta{grid-column:span 2;background:#0f3326;color:#f4efe0}
+.patta p{color:#b9cbbf}
+.patta .pc{position:absolute;right:30px;top:34px;width:150px;height:110px;pointer-events:none}
+.patta .pc i{position:absolute;width:64px;height:90px;border-radius:10px;background:#f4efe0;top:6px;right:58px;transform:rotate(-14deg);box-shadow:0 10px 20px -8px rgba(0,0,0,.5);transition:transform .3s}
+.patta .pc i+i{background:#e8c36a;right:18px;transform:rotate(10deg)}
+.patta .pc i::after{content:"♥";position:absolute;left:8px;top:4px;color:#e2483d;font-size:18px}
+.patta .pc i+i::after{content:"♠";color:#1a1408;font-size:34px;left:18px;top:22px}
+.patta:hover .pc i{transform:rotate(-22deg) translateX(-6px)}.patta:hover .pc i+i{transform:rotate(16deg) translateX(6px)}
 .soon{background:transparent;border:1.5px dashed var(--line);color:var(--mute)}
 .soon h2{color:var(--ink);font-size:32px}
 .about{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:60px 0}
@@ -71,7 +79,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 46px;display:flex;justify
 .demo-ph video{width:100%;height:100%;border-radius:36px;object-fit:cover;display:block;background:#000}
 @media(max-width:860px){.demo-in{grid-template-columns:1fr;justify-items:center;text-align:center}.demo p{margin:0 auto}}
 .kofi{display:inline-flex;align-items:center;gap:10px;background:#ff5b1f;color:#fff!important;font-weight:700;font-size:15px;padding:13px 20px;border-radius:999px;text-decoration:none;transition:transform .15s}.kofi:hover{transform:translateY(-2px)}.kofi svg{flex:0 0 auto}
-@media(max-width:860px){.apps{grid-template-columns:1fr}.tappio{grid-column:auto}.soon.wide{flex-direction:column;align-items:flex-start}.about{grid-template-columns:1fr}.app{min-height:300px}.tappio .cards{width:240px;height:160px;right:-70px;bottom:auto;top:-62px;opacity:.9}.tappio img.ic{display:none}.tappio{padding-top:150px}}
+@media(max-width:860px){.apps{grid-template-columns:1fr}.tappio{grid-column:auto}.patta{grid-column:auto}.soon{min-height:0}.patta .pc{top:44px;right:14px;transform:scale(.85)}.soon.wide{flex-direction:column;align-items:flex-start}.about{grid-template-columns:1fr}.app{min-height:300px}.tappio .cards{width:240px;height:160px;right:-70px;bottom:auto;top:-62px;opacity:.9}.tappio img.ic{display:none}.tappio{padding-top:150px}}
 </style>
 </head>
 <body>
@@ -102,8 +110,15 @@ footer{border-top:1px solid var(--line);padding:28px 0 46px;display:flex;justify
       <p>Can't decide? Add your options, spin the wheel and do what it lands on. Knock-out mode, saved wheels and shareable links.</p>
       <span class="go">Spin a wheel →</span>
     </a>
-    <div class="app soon wide">
-      <span class="no">APP 03</span>
+    <a class="app patta" href="https://patta.web01labs.com/">
+      <div class="pc" aria-hidden="true"><i></i><i></i></div>
+      <span class="no">APP 03 · ANDROID + WEB</span>
+      <h2>Patta</h2>
+      <p>Card night scores without the Excel sheet. Rummy, Kachuful, Mendikot, 29, Teen Patti and 17 more, rules built in.</p>
+      <span class="go">Keep score →</span>
+    </a>
+    <div class="app soon">
+      <span class="no">APP 04</span>
       <h2>In the lab.</h2>
       <p>The next micro app is being built. Check back soon.</p>
     </div>
@@ -134,7 +149,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 46px;display:flex;justify
 
   <footer>
     <span>© 2026 web01labs</span>
-    <span><a href="https://tappio.web01labs.com/privacy.html">Tappio privacy</a> &nbsp;·&nbsp; <a href="https://spinly.web01labs.com/privacy.html">Spinly privacy</a> &nbsp;·&nbsp; <a href="https://ko-fi.com/ameykulkarni10" target="_blank" rel="noopener">Buy me a coffee</a></span>
+    <span><a href="https://tappio.web01labs.com/privacy.html">Tappio privacy</a> &nbsp;·&nbsp; <a href="https://spinly.web01labs.com/privacy.html">Spinly privacy</a> &nbsp;·&nbsp; <a href="https://patta.web01labs.com/privacy.html">Patta privacy</a> &nbsp;·&nbsp; <a href="https://ko-fi.com/ameykulkarni10" target="_blank" rel="noopener">Buy me a coffee</a></span>
   </footer>
 </div>
 </body>
